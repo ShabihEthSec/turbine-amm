@@ -1,0 +1,19 @@
+[toolchain]
+package_manager = "yarn"
+anchor_version = "1.0.1"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+turbine_amm = "7cKrwSQFh8Mr2KNpVyPGayAiP51XEYZrV7vtF2JUbYEk"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "cargo test"
+
+[hooks]
